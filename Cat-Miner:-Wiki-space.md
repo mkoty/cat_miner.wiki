@@ -12,3 +12,7 @@
 [GPS-датчики и фитнес-трекеры и для животных: не теряйте друзей!](http://fitneschasy.ru/luchshie-trekeryi-i-umnyie-osheyniki-dlya-koshek/)
 
 [Маячок для кошки: чтобы никто не потерялся](http://catpeople.ru/catification/mayachok-dlya-koshki-chtobyi-nikto-ne-poteryalsya.html)
+
+
+## Черновик требований от Степана
+
